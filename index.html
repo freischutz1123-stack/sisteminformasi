@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BidanCerdas - Kalkulator HPL & Edukasi Ibu Hamil</title>
+    <meta name="description" content="BidanCerdas membantu ibu hamil menghitung HPL dan mendapatkan edukasi kesehatan ibu dan anak.">
+    <meta name="keywords" content="bidan, hpl, kehamilan, ibu hamil, kalkulator hpl">
+    <meta name="author" content="BidanCerdas">
+
+    <link rel="icon" href="favicon.ico">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-rose-50 text-gray-800 scroll-smooth">
+
+<nav class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="#" class="text-2xl font-bold text-rose-600">Bidan<span class="text-rose-400">Cerdas</span></a>
+        <div class="hidden md:flex space-x-6 items-center">
+            <a href="#home" class="hover:text-rose-600">Beranda</a>
+            <a href="#kalkulator" class="hover:text-rose-600">Cek HPL</a>
+            <a href="#edukasi" class="hover:text-rose-600">Edukasi</a>
+            <a href="https://wa.me/628123456789" target="_blank" class="bg-rose-500 text-white px-5 py-2 rounded-full hover:bg-rose-600 transition">Konsultasi</a>
+        </div>
+    </div>
+</nav>
+
+<header id="home" class="py-16 md:py-24">
+    <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <span class="bg-rose-100 text-rose-600 px-4 py-1 rounded-full text-sm font-semibold">Sahabat Ibu & Bayi</span>
+            <h1 class="text-4xl md:text-5xl font-bold mt-4 leading-tight">
+                Kehamilan Sehat,<br><span class="text-rose-500">Persalinan Bahagia.</span>
+            </h1>
+            <p class="mt-6 text-gray-600 text-lg">
+                Dukungan profesional untuk kehamilan hingga tumbuh kembang anak dengan informasi medis terpercaya.
+            </p>
+            <div class="mt-8 flex gap-4">
+                <a href="#kalkulator" class="bg-rose-500 text-white px-8 py-3 rounded-lg shadow hover:bg-rose-600 transition">Hitung HPL</a>
+                <a href="#edukasi" class="bg-white border border-rose-200 px-8 py-3 rounded-lg hover:bg-rose-50 transition">Lihat Tips</a>
+            </div>
+        </div>
+        <div class="bg-rose-200 h-80 rounded-3xl flex items-center justify-center text-rose-700 shadow-inner">
+            <i class="fas fa-baby-carriage text-9xl opacity-50"></i>
+        </div>
+    </div>
+</header>
+
+<section id="kalkulator" class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="max-w-2xl mx-auto bg-rose-50 p-8 rounded-2xl shadow border border-rose-100">
+            <h2 class="text-2xl font-bold text-center mb-6">Kalkulator Hari Perkiraan Lahir (HPL)</h2>
+
+            <label class="block text-sm font-medium text-gray-700 mb-2">Tanggal Pertama Haid Terakhir (HPHT)</label>
+            <input type="date" id="hpht" class="w-full p-3 rounded-md border-gray-300 shadow-sm focus:ring-rose-500 focus:border-rose-500">
+
+            <button onclick="hitungHPL()" class="mt-4 w-full bg-rose-600 text-white py-3 rounded-md font-bold hover:bg-rose-700 transition">Hitung Sekarang</button>
+
+            <div id="hasilHPL" class="hidden mt-6 p-4 bg-white border-l-4 border-rose-500 rounded shadow">
+                <p class="text-gray-600">Perkiraan Lahir Si Buah Hati:</p>
+                <p id="tanggalHPL" class="text-2xl font-bold text-rose-600"></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="edukasi" class="py-20">
+    <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12">Edukasi Kesehatan Ibu</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow border-b-4 border-rose-400">
+                <div class="text-rose-500 text-3xl mb-4"><i class="fas fa-utensils"></i></div>
+                <h3 class="text-xl font-bold mb-2">Nutrisi Ibu Hamil</h3>
+                <p class="text-gray-500">Asam folat, zat besi, dan kalsium penting untuk perkembangan janin.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow border-b-4 border-rose-400">
+                <div class="text-rose-500 text-3xl mb-4"><i class="fas fa-person-walking"></i></div>
+                <h3 class="text-xl font-bold mb-2">Senam Hamil</h3>
+                <p class="text-gray-500">Gerakan ringan untuk melancarkan persalinan dan mengurangi nyeri punggung.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow border-b-4 border-rose-400">
+                <div class="text-rose-500 text-3xl mb-4"><i class="fas fa-droplet"></i></div>
+                <h3 class="text-xl font-bold mb-2">Manajemen ASI</h3>
+                <p class="text-gray-500">Tips ASI eksklusif dan penyimpanan ASI bagi ibu bekerja.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-rose-900 text-white py-12">
+    <div class="container mx-auto px-6 text-center">
+        <p class="font-bold text-xl mb-2">BidanCerdas</p>
+        <p class="text-rose-200 text-sm">Informasi bersifat edukasi dan tidak menggantikan konsultasi medis profesional.</p>
+
+        <div class="mt-6 flex justify-center space-x-4">
+            <a href="#" class="w-10 h-10 bg-rose-800 rounded-full flex items-center justify-center hover:bg-rose-700"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="w-10 h-10 bg-rose-800 rounded-full flex items-center justify-center hover:bg-rose-700"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </div>
+</footer>
+
+<script>
+function hitungHPL() {
+    const hpht = document.getElementById('hpht').value;
+    if (!hpht) {
+        alert("Silakan pilih tanggal HPHT!");
+        return;
+    }
+
+    const tanggal = new Date(hpht);
+    const hpl = new Date(tanggal);
+    hpl.setDate(tanggal.getDate() + 280);
+
+    const opsi = { year: 'numeric', month: 'long', day: 'numeric' };
+    document.getElementById('tanggalHPL').innerText = hpl.toLocaleDateString('id-ID', opsi);
+    document.getElementById('hasilHPL').classList.remove('hidden');
+}
+</script>
+
+</body>
+</html>
